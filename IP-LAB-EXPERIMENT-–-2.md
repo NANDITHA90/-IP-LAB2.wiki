@@ -58,7 +58,24 @@ Network conditions are dynamic.
 The routing path may change based on network congestion, traffic, and other factors.
 The number of hops and round-trip times may differ in subsequent runs due to changes in the network topology, load balancing, or routing policies.
 
+# 3) NETSTAT
 
+a) Use netstat to display information about the routing table.
+
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/37e6b680-d4b4-4da1-8b08-e0582d83291d)
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/1d589ab7-cc1b-48e3-ab00-dcee361c77bc)
+
+b) Use netstat to display about ethernet statistics.
+
+- Using netstat -e
+
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/5007f9e2-54e7-429a-b4da-86112ef5c51e)
+
+- Using netstat -s
+
+![Screenshot (172)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/ddb052a6-0b4c-453a-8d68-e64029d01fc9)
+![Screenshot (173)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/ce844f79-787f-4724-abe7-4ea0f587e3f3)
+![Screenshot (174)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/fca1af72-5139-4d29-b528-86f1311dc78f)
 
 
 
