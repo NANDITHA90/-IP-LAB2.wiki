@@ -2,6 +2,8 @@
 Using ping on google.com and documenting the results based on the output received. [Finding the IP
 address, Time to live value, and round-trip time value].
 
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/1feb48c5-c9f8-4fb0-a002-24a58155c2f8)
+
 
 # 2) TRACERT
 - Hop-by-Hop Route Visualization: Tracert visualizes the route taken by packets as they traverse the network from the source to the destination. The command displays a list of HOPS (Intermediate Routers) along the way and provides valuable information about round-trip times to each hop. This helps in diagnosing connectivity issues and understanding the network path.
@@ -16,8 +18,8 @@ address, Time to live value, and round-trip time value].
 a) It starts the traceroute to "google.com" and display the hops and round-trip times.
 Number of hops the machine away from google.com : over a maximum of 30 hops.
 
-![Screenshot (167)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/dfcc9059-ed97-473c-ad11-bc37cc71495e)
 (Performing the Operation again after some time for checking the results)
+![Screenshot (167)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/dfcc9059-ed97-473c-ad11-bc37cc71495e)
 
 b) While performing the command again after some time, the results vary each time when we run it.
 Network conditions are dynamic.
