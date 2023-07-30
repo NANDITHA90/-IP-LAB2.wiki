@@ -16,12 +16,14 @@ address, Time to live value, and round-trip time value].
 a) It starts the traceroute to "google.com" and display the hops and round-trip times.
 Number of hops the machine away from google.com : over a maximum of 30 hops.
 
+![Screenshot (167)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/dfcc9059-ed97-473c-ad11-bc37cc71495e)
+(Performing the Operation again after some time for checking the results)
+
 b) While performing the command again after some time, the results vary each time when we run it.
 Network conditions are dynamic.
 The routing path may change based on network congestion, traffic, and other factors.
 The number of hops and round-trip times may differ in subsequent runs due to changes in the network topology, load balancing, or routing policies.
 
-When comparing the output of tracert between different runs, focus on the overall trend and patterns rather than minute differences in hop counts or RTT values. If you notice significant variations or consistently poor connectivity to "google.com," it may be worth investigating further for potential network issues.
 
 
 
