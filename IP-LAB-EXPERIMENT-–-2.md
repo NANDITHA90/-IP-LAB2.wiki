@@ -12,6 +12,7 @@ address, Time to live value, and round-trip time value].
 
 ![Screenshot (166)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/8820287c-7f38-4aa6-87c5-b76e870705cf)
 (Attaching [a]Try tracert over google.com  [b]Type tracert -d google.com)
+
 a) It starts the traceroute to "google.com" and display the hops and round-trip times.
 Number of hops the machine away from google.com : over a maximum of 30 hops.
 
