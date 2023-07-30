@@ -1,11 +1,11 @@
 # 1) PING
  
-a) Using ping on google.com and documenting the results based on the output received. [Finding the IP
+**a)** Using ping on google.com and documenting the results based on the output received. [Finding the IP
 address, Time to live value, and round-trip time value].
 
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/be9477af-59f6-49d9-9e52-9d458188578e)
 
-b) By default, ping will send 4 packets to check the details, here you must send 8 packets to
+**b)** By default, ping will send 4 packets to check the details, here you must send 8 packets to
 check the output over google.com.
 
 Purpose of having many packets is advantageous. 
@@ -20,7 +20,7 @@ Purpose of having many packets is advantageous.
 
 - Network Fluctuations: Network conditions can change over time. By sending more packets, we can observe how the network performance evolves during the process of Ping command test.
 
-c) Ping-ing your local host.
+**c)** Ping-ing your local host.
 
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/7df150e7-132a-459b-a892-e55eccd1f2a8)
 
@@ -47,25 +47,25 @@ c) Ping-ing your local host.
 ![Screenshot (166)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/8820287c-7f38-4aa6-87c5-b76e870705cf)
 (Attaching [a]Try tracert over google.com  [b]Type tracert -d google.com)
 
-a) It starts the traceroute to "google.com" and display the hops and round-trip times.
+**a)** It starts the traceroute to "google.com" and display the hops and round-trip times.
 Number of hops the machine away from google.com : over a maximum of 30 hops.
 
 (Performing the Operation again after some time for checking the results)
 ![Screenshot (167)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/dfcc9059-ed97-473c-ad11-bc37cc71495e)
 
-b) While performing the command again after some time, the results vary each time when we run it.
+**b)** While performing the command again after some time, the results vary each time when we run it.
 Network conditions are dynamic.
 The routing path may change based on network congestion, traffic, and other factors.
 The number of hops and round-trip times may differ in subsequent runs due to changes in the network topology, load balancing, or routing policies.
 
 # 3) NETSTAT
 
-a) Use netstat to display information about the routing table.
+**a)** Use netstat to display information about the routing table.
 
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/37e6b680-d4b4-4da1-8b08-e0582d83291d)
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/1d589ab7-cc1b-48e3-ab00-dcee361c77bc)
 
-b) Use netstat to display about ethernet statistics.
+**b)** Use netstat to display about ethernet statistics.
 
 - Using netstat -e
 
@@ -97,26 +97,45 @@ b) Use netstat to display about ethernet statistics.
 
 - Reverse DNS Lookup: nslookup can perform reverse DNS lookups, where we input an IP address, and it provides the corresponding domain name if available. This is useful for verifying the ownership of IP addresses.
 
-a) Use nslookup to find out the internet address of the domain amrita.edu
+**a)** Use nslookup to find out the internet address of the domain amrita.edu
 
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/c2ef82ee-f668-4e61-9e99-b3c397516842)
 
-b)  Mail exchanger for the domain google.com.
+**b)**  Mail exchanger for the domain google.com.
 
 The mail exchanger (MX) records for the domain "google.com" indicate the mail servers responsible for handling incoming email messages for the domain. These MX records are used by other mail servers to determine where to deliver emails addressed to users at the "google.com" domain.
 
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/0e53d6cd-049b-4dfb-9fe1-5afedee5916a)
 
-c) Name server for amrita.edu.
+**c)** Name server for amrita.edu.
 
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/47a31805-7070-4e1e-8730-bec9a249ef34)
 
 # 5) ARP and RARP
 ARP (Address Resolution Protocol) and RARP (Reverse Address Resolution Protocol) are network protocols used in the TCP/IP protocol suite to map between IP addresses and MAC (Media Access Control) addresses in a local network.
 
-## - ARP 
-  - 
+**- ARP**
+- used to resolve or map an IP address to the corresponding MAC address on a local area network (LAN).
+- When a device wants to communicate with another device on the same LAN, it needs the MAC address of the target device to deliver the data at the link layer (data link layer) of the OSI model. ARP is used for this purpose.
 
+**- RARP**
+- older and less commonly used protocol than ARP.
+-  Its purpose is the reverse of ARP: RARP is used to resolve a MAC address to the corresponding IP address on a local network.
 
+**a)** Using arp command to find the gateway address and host systems hardware address.
+
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/624fd495-0c14-4baf-9217-55874a06b144)
+
+**b)** Finding the arp entries for a particular interface.
+
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/cbb3b1e2-f5a8-4654-a3ff-be0a66a5ddd0)
+
+**c)** Deleting an arp entry.
+
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/16394495-7a32-4123-b2d4-7525cbd37c34)
+
+**d)** Add and arp entry in arp cache.
+
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/cb85dcbc-f1e4-43b6-b9b3-1f4460710be8)
 
 
