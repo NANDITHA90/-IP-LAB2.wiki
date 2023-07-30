@@ -1,8 +1,40 @@
-# 1) PING 
-Using ping on google.com and documenting the results based on the output received. [Finding the IP
+# 1) PING
+ 
+a) Using ping on google.com and documenting the results based on the output received. [Finding the IP
 address, Time to live value, and round-trip time value].
 
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/be9477af-59f6-49d9-9e52-9d458188578e)
+
+b) By default, ping will send 4 packets to check the details, here you must send 8 packets to
+check the output over google.com.
+
+Purpose of having many packets is advantageous. 
+
+- Statistical Reliability: By sending multiple packets, we can calculate more reliable statistics, such as average round-trip time, packet loss rate, and standard deviation. With just a few packets, the results may have more possibility to get harmed (kind of risk) to fluctuations caused by temporary network issues.
+
+- Packet Loss Detection: Sending more packets allows us to identify potential packet loss issues. If some packets are lost during the process, it can indicate network congestion or connectivity problems.
+
+- Response Time Variability: The RTT (Round-Trip Time) values can vary from packet to packet due to network conditions. Collecting multiple RTT values helps us to understand the variability of response times.
+
+- Path Diversity: In some situations, network traffic might be routed differently for different packets. By sending more packets, we can know if the paths taken by different packets show any significant differences.
+
+- Network Fluctuations: Network conditions can change over time. By sending more packets, we can observe how the network performance evolves during the process of Ping command test.
+
+c) Ping-ing your local host.
+
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/7df150e7-132a-459b-a892-e55eccd1f2a8)
+
+- It helps to perform a basic test of the computer's networking capabilities and to ensure that the TCP/IP stack is functioning correctly.
+
+- Testing Network Stack: By pinging the local host, we are sending an ICMP (Internet Control Message Protocol) echo request packet to our own machine and waiting for the echo reply. This ensures that the networking stack is operational and capable of processing network packets.
+
+- Verifying TCP/IP Configuration: Pinging the local host is a way to verify that the computer's IP address and TCP/IP configuration are perfectly set up. If we successfully ping the loopback address, that indicates that the network configuration is functioning as expected.
+
+- Testing Network Interface: The loopback test confirms that the network interface (NIC or network adapter) is working correctly. If the loopback test fails, it could indicate an issue with the network adapter or its drivers.
+
+- Isolation of Network Issues: Pinging the local host helps to isolate networking problems. If we successfully ping the loopback address but have issues pinging external hosts, it informs that the problem lies outside the local machine.
+
+- Debugging and Troubleshooting: While troubleshooting network-related issues, pinging the local host can help to check basic connectivity. It allows us to ensure that the computer can communicate with itself and that network protocols are functioning as expected.
 
 
 # 2) TRACERT
