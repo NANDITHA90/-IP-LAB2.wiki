@@ -77,6 +77,45 @@ b) Use netstat to display about ethernet statistics.
 ![Screenshot (173)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/ce844f79-787f-4724-abe7-4ea0f587e3f3)
 ![Screenshot (174)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/fca1af72-5139-4d29-b528-86f1311dc78f)
 
+# NSLOOKUP
+
+- The 'nslookup' (Name Server Lookup) command is a network tool.
+
+- It is used to query Domain Name System (DNS) servers to obtain information about domain names or IP addresses.
+
+- Its main purpose is to help users and system administrators troubleshoot DNS-related issues, gather DNS information, and perform DNS-related tasks.
+
+- DNS Resolution: The most common use of nslookup is to resolve domain names to their corresponding IP addresses and vice versa.
+
+- Checking DNS Records: nslookup allows us to query DNS records of different types, such as A records (IPv4 address), AAAA records (IPv6 address), MX records (mail exchange servers), CNAME records (canonical name), and more. This is useful for verifying the DNS configuration and troubleshooting issues related to specific DNS records.
+
+- Testing DNS Servers: nslookup enables us to test the responsiveness and reliability of DNS servers by querying them directly.
+
+- Troubleshooting Network Issues: When we are facing network connectivity issues, nslookup can help us identify if the problem is related to DNS resolution. If the name resolution fails or returns unexpected results, it can indicate DNS misconfigurations or issues with the DNS infrastructure.
+
+- Analyzing DNS Propagation: When making changes to DNS records, such as updating the IP address of a website, nslookup can be used to check DNS propagation. This is helpful to see if the DNS changes have propagated across different DNS servers worldwide.
+
+- Reverse DNS Lookup: nslookup can perform reverse DNS lookups, where we input an IP address, and it provides the corresponding domain name if available. This is useful for verifying the ownership of IP addresses.
+
+a) Use nslookup to find out the internet address of the domain amrita.edu
+
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/c2ef82ee-f668-4e61-9e99-b3c397516842)
+
+b)  Mail exchanger for the domain google.com.
+
+The mail exchanger (MX) records for the domain "google.com" indicate the mail servers responsible for handling incoming email messages for the domain. These MX records are used by other mail servers to determine where to deliver emails addressed to users at the "google.com" domain.
+
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/0e53d6cd-049b-4dfb-9fe1-5afedee5916a)
+
+c) Name server for amrita.edu.
+
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/47a31805-7070-4e1e-8730-bec9a249ef34)
+
+# 5) ARP and RARP
+ARP (Address Resolution Protocol) and RARP (Reverse Address Resolution Protocol) are network protocols used in the TCP/IP protocol suite to map between IP addresses and MAC (Media Access Control) addresses in a local network.
+
+## - ARP 
+  - 
 
 
 
