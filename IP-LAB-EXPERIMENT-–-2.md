@@ -2,7 +2,7 @@
 Using ping on google.com and documenting the results based on the output received. [Finding the IP
 address, Time to live value, and round-trip time value].
 
-![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/1feb48c5-c9f8-4fb0-a002-24a58155c2f8)
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/be9477af-59f6-49d9-9e52-9d458188578e)
 
 
 # 2) TRACERT
