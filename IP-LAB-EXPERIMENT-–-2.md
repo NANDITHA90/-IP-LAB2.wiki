@@ -138,4 +138,16 @@ ARP (Address Resolution Protocol) and RARP (Reverse Address Resolution Protocol)
 
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/cb85dcbc-f1e4-43b6-b9b3-1f4460710be8)
 
+# 6) TCPDUMP
+
+**a)** Using tcpdump, getting the information about the general incoming network traffic with domain 
+names.
+
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/3a0300bc-eada-40f8-89e7-7b324aac617f)
+
+**b)** Using tcpdump, get the information about the general incoming network traffic with ip
+address on specific interface
+
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/dbc944d1-f30d-4ac4-a697-958745e68e28)
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/fd9aa6dd-8c50-44b8-8627-c483f6b4c333)
 
