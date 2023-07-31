@@ -160,15 +160,15 @@ Using Evidence.pcapng as evidence file.
 - **Capture Traffic**: Using tool like Wireshark allows us to inspect the packets and understand the communication.
 - **Filtering Relevant Packets**: Applying filters in Wireshark to isolate the packets that are relevant to the PING activity and the unknown IP address. Here we are using PING, so using ICMP for the filtering process.
 
-Filtering by ICMP
+Filtering by **ICMP**
 
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/cdbb4a03-5036-422b-9d61-c32d0f9b338a)
 
-After Filtering, we find 2 packets.
+After Filtering, we find **2 packets**.
 
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/d7b46007-5e05-4147-8c56-a1e215b004b6)
 
-**a)** Data Transferred: ### 70:61:73:73:21:40:23:24
+**a)** Data Transferred: **70:61:73:73:21:40:23:24**
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/564d78ad-f596-493e-bfd7-66bd6c05ca32)
 
 **b)** Finding the source and destination IP of that log:
@@ -176,8 +176,10 @@ After Filtering, we find 2 packets.
 - Destination : **192.168.31.16**
 
 **c)**   Data length (Bytes) and the checksum status on destination.
-- Data length (Bytes) : 8
-- Checksum status on destination : Good
+- Data length (Bytes) : **8**
+- Checksum status on destination : **Good**
 
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/244d6ae2-acb2-4468-85e4-e43081122f0a)
+
+### B) Unencrypted Web Traffic.
 
