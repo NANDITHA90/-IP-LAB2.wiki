@@ -208,20 +208,20 @@ After Filtering, we find **2 packets**.
 
 **Conversation:**
 
-Hi.
-Hi customer support team.
-This is Sashi here.
-I would want to be as knapshot to clear this level.
-Could you help me with that?
-Okay, don't share this password to anyone.
-Sure,
-L for lassoer
-I for igive
-m for a Masterbilt
-B as a battlefield
-O as an outthrust
-Thank you.
-Alright thank you.
+- Hi.
+- Hi customer support team.
+- This is Sashi here.
+- I would want to be as knapshot to clear this level.
+- Could you help me with that?
+- Okay, don't share this password to anyone.
+- Sure,
+- L for lassoer
+- I for igive
+- M for a Masterbilt
+- B as a battlefield
+- O as an outthrust
+- Thank you.
+- Alright thank you.
 
 **b)** The call-ID when the status of the call is Ringing.
 
