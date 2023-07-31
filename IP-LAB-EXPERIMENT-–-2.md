@@ -156,8 +156,8 @@ address on specific interface
 Using Evidence.pcapng as evidence file.
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/a68312ba-f9d1-4bbe-9d61-5b27da4f86b9)
 
-Analyzing the traffic file.
-- ### Capture Traffic: Using tool like Wireshark allows us to inspect the packets and understand the communication.
+### A) Analyzing the traffic file.
+- **Capture Traffic**: Using tool like Wireshark allows us to inspect the packets and understand the communication.
 - **Filtering Relevant Packets**: Applying filters in Wireshark to isolate the packets that are relevant to the PING activity and the unknown IP address. Here we are using PING, so using ICMP for the filtering process.
 
 Filtering by ICMP
@@ -172,5 +172,12 @@ After Filtering, we find 2 packets.
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/564d78ad-f596-493e-bfd7-66bd6c05ca32)
 
 **b)** Finding the source and destination IP of that log:
-- Source : ### 192.168.31.89
-- Destination : ### 192.168.31.16
+- Source : **192.168.31.89**
+- Destination : **192.168.31.16**
+
+**c)**   Data length (Bytes) and the checksum status on destination.
+- Data length (Bytes) : 8
+- Checksum status on destination : Good
+
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/244d6ae2-acb2-4468-85e4-e43081122f0a)
+
