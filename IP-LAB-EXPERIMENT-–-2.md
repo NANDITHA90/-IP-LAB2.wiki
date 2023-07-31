@@ -154,6 +154,7 @@ address on specific interface
 # 7) WIRESHARK
 
 Using Evidence.pcapng as evidence file.
+
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/a68312ba-f9d1-4bbe-9d61-5b27da4f86b9)
 
 ### A) Analyzing the traffic file.
@@ -183,3 +184,51 @@ After Filtering, we find **2 packets**.
 
 ### B) Unencrypted Web Traffic.
 
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/5e0f17e9-10db-4995-a0ed-d64c768d0176)
+
+**a)** The name and type of file :
+- Name : **http://192.168.31.67/.1.jpg**
+- Type : **image/jpeg\r\n**
+
+**b)** Exporting the file from that web traffic, then analyzing the file for any secret information.
+
+![Screenshot (188)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/416f69a7-b629-4d77-a64a-e197f231c6f4)
+
+**c)** The hostname in which the file is stored.
+
+- Hostname : **192.168.31.67**
+
+![Screenshot (188)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/22a4797c-c8d2-42fc-96b4-066cf17ee887)
+
+### C) Sensitive Information Via Call, the traffic has been captured.
+
+**a)** Analyzing the traffic and finding those conversations and extracting the sensitive information in it.
+
+![Screenshot (190)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/4cccae4f-790d-4b98-95a4-dc7d9bf553a7)
+
+**Conversation:**
+
+Hi.
+Hi customer support team.
+This is Sashi here.
+I would want to be as knapshot to clear this level.
+Could you help me with that?
+Okay, don't share this password to anyone.
+Sure,
+L for lassoer
+I for igive
+m for a Masterbilt
+B as a battlefield
+O as an outthrust
+Thank you.
+Alright thank you.
+
+**b)** The call-ID when the status of the call is Ringing.
+
+![Screenshot (193)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/5e760eff-c8d9-4ef9-9bb5-2c332fe7b5d4)
+
+![Screenshot (195)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/8a999e09-3b6b-416c-9e1c-d28992eca1d1)
+
+### D) Bluetooth Devices Communications
+
+![Screenshot (197)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/a7b51c3c-a6be-4192-85ab-d053eb970d4a)
