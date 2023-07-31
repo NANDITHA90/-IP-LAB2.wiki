@@ -151,3 +151,26 @@ address on specific interface
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/dbc944d1-f30d-4ac4-a697-958745e68e28)
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/fd9aa6dd-8c50-44b8-8627-c483f6b4c333)
 
+# 7) WIRESHARK
+
+Using Evidence.pcapng as evidence file.
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/a68312ba-f9d1-4bbe-9d61-5b27da4f86b9)
+
+Analyzing the traffic file.
+- ### Capture Traffic: Using tool like Wireshark allows us to inspect the packets and understand the communication.
+- **Filtering Relevant Packets**: Applying filters in Wireshark to isolate the packets that are relevant to the PING activity and the unknown IP address. Here we are using PING, so using ICMP for the filtering process.
+
+Filtering by ICMP
+
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/cdbb4a03-5036-422b-9d61-c32d0f9b338a)
+
+After Filtering, we find 2 packets.
+
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/d7b46007-5e05-4147-8c56-a1e215b004b6)
+
+**a)** Data Transferred: ### 70:61:73:73:21:40:23:24
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/564d78ad-f596-493e-bfd7-66bd6c05ca32)
+
+**b)** Finding the source and destination IP of that log:
+- Source : ### 192.168.31.89
+- Destination : ### 192.168.31.16
