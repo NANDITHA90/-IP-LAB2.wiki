@@ -263,6 +263,3 @@ PWK (Pair Wise Key):
 
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/efda5afa-6019-4555-ac9c-330d9b054fb2)
 
-                                                       
-
-                                                  -------------------------------------------------------------
