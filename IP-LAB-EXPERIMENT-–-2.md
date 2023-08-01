@@ -190,6 +190,10 @@ After Filtering, we find **2 packets**.
 - Name : **http://192.168.31.67/.1.jpg**
 - Type : **image/jpeg\r\n**
 
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/f423bb1e-93ac-435b-89bc-221640b6e6ed)
+![Screenshot (206)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/254cff68-58c1-4364-b32b-61bfb555dd78)
+
+
 **b)** Exporting the file from that web traffic, then analyzing the file for any secret information.
 
 ![Screenshot (188)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/416f69a7-b629-4d77-a64a-e197f231c6f4)
