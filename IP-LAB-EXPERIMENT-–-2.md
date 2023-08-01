@@ -253,3 +253,16 @@ PWK (Pair Wise Key):
 - **.... .... .... 1... = Key Type: Pairwise Key**
 
 ![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/f1913850-083c-467c-a224-53ce4fd25a1f)
+
+**b)** Geo-locating all the endpoint of wireless devices.
+
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/de7cfdd9-2e87-45ec-8995-b553b26fa66a)
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/a8dac9e5-6383-45f0-92d5-87fb28a3d5aa)
+
+**c)** Protocol Level Information Transfer
+
+![image](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/efda5afa-6019-4555-ac9c-330d9b054fb2)
+
+                                                       
+
+                                                  -------------------------------------------------------------
