@@ -77,7 +77,7 @@ The number of hops and round-trip times may differ in subsequent runs due to cha
 ![Screenshot (173)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/ce844f79-787f-4724-abe7-4ea0f587e3f3)
 ![Screenshot (174)](https://github.com/NANDITHA90/-IP-LAB2/assets/85455463/fca1af72-5139-4d29-b528-86f1311dc78f)
 
-# NSLOOKUP
+# 4) NSLOOKUP
 
 - The 'nslookup' (Name Server Lookup) command is a network tool.
 
